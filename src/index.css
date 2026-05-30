@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════
+   DEFAULT THEME  (Blue Professional)
+═══════════════════════════════════════ */
+:root,
+[data-theme="default"] {
+  --color-blue-900: #0a3a6b;
+  --color-blue-800: #0f4c8a;
+  --color-blue-700: #1a6dcc;
+  --color-blue-600: #2e86de;
+  --color-blue-500: #5ba4f0;
+  --color-blue-400: #8ec2f7;
+  --color-blue-200: #dbeeff;
+  --color-blue-100: #edf5ff;
+  --color-blue-50:  #f5faff;
+
+  --color-text-dark: #0f1f3d;
+  --color-text-body: #334155;
+
+  --color-page-bg:      #ffffff;
+  --color-section-alt:  #f5faff;
+  --color-footer-bg:    #1e293b;
+  --color-footer-text:  rgba(255,255,255,0.7);
+
+  --color-nav-bg:       rgba(255,255,255,0.92);
+  --color-nav-border:   rgba(203,213,225,0.6);
+  --color-nav-link:     #64748b;
+  --color-nav-hover-bg: #eff6ff;
+
+  --color-card-bg:      #ffffff;
+  --color-card-border:  rgba(203,213,225,0.5);
+
+  --gradient-hero:      linear-gradient(135deg, #f5faff 0%, #dbeeff 50%, #f5faff 100%);
+  --gradient-primary:   linear-gradient(135deg, #1a6dcc, #5ba4f0);
+  --gradient-cta-bg:    linear-gradient(135deg, #0f4c8a, #1a6dcc);
+
+  --color-accent:       #1a6dcc;
+  --color-accent-light: #5ba4f0;
+  --color-accent-glow:  rgba(26,109,204,0.3);
+
+  --scrollbar-thumb:    #cbd5e1;
+  --selection-bg:       rgba(26,109,204,0.15);
+
+  --btn-primary-bg:     #1a6dcc;
+  --btn-primary-hover:  #0f4c8a;
+  --btn-primary-text:   #ffffff;
+  --btn-primary-shadow: rgba(26,109,204,0.3);
+}
+
+/* ═══════════════════════════════════════
+   SAGE THEME  (White + Sage Green / Grey)
+   "Fresh, trustworthy, Anthropic-palette-ish"
+═══════════════════════════════════════ */
+[data-theme="sage"] {
+  --color-blue-900: #1a2e1a;
+  --color-blue-800: #1f3d2a;
+  --color-blue-700: #2d6a4f;
+  --color-blue-600: #3a8f6a;
+  --color-blue-500: #52b788;
+  --color-blue-400: #80c9a8;
+  --color-blue-200: #d8f0e7;
+  --color-blue-100: #eef7f2;
+  --color-blue-50:  #f5fbf8;
+
+  --color-text-dark: #0d1f16;
+  --color-text-body: #2d4a38;
+
+  --color-page-bg:      #ffffff;
+  --color-section-alt:  #f5fbf8;
+  --color-footer-bg:    #0d1f16;
+  --color-footer-text:  rgba(255,255,255,0.65);
+
+  --color-nav-bg:       rgba(255,255,255,0.94);
+  --color-nav-border:   rgba(180,210,195,0.6);
+  --color-nav-link:     #4a6b57;
+  --color-nav-hover-bg: #eef7f2;
+
+  --color-card-bg:      #ffffff;
+  --color-card-border:  rgba(180,210,195,0.5);
+
+  --gradient-hero:      linear-gradient(135deg, #f5fbf8 0%, #d8f0e7 50%, #f5fbf8 100%);
+  --gradient-primary:   linear-gradient(135deg, #2d6a4f, #52b788);
+  --gradient-cta-bg:    linear-gradient(135deg, #1f3d2a, #2d6a4f);
+
+  --color-accent:       #2d6a4f;
+  --color-accent-light: #52b788;
+  --color-accent-glow:  rgba(45,106,79,0.3);
+
+  --scrollbar-thumb:    #b4d2c3;
+  --selection-bg:       rgba(45,106,79,0.15);
+
+  --btn-primary-bg:     #2d6a4f;
+  --btn-primary-hover:  #1f3d2a;
+  --btn-primary-text:   #ffffff;
+  --btn-primary-shadow: rgba(45,106,79,0.3);
+}
+
+/* ═══════════════════════════════════════
+   SAAS DARK THEME  (shadcn-inspired)
+   Dark slate + violet accent
+═══════════════════════════════════════ */
+[data-theme="saas"] {
+  --color-blue-900: #1e1033;
+  --color-blue-800: #2d1857;
+  --color-blue-700: #7c3aed;
+  --color-blue-600: #8b5cf6;
+  --color-blue-500: #a78bfa;
+  --color-blue-400: #c4b5fd;
+  --color-blue-200: #3b2a6e;
+  --color-blue-100: #2d1f5c;
+  --color-blue-50:  #1c1535;
+
+  --color-text-dark: #f1f5f9;
+  --color-text-body: #94a3b8;
+
+  --color-page-bg:      #09090b;
+  --color-section-alt:  #111116;
+  --color-footer-bg:    #050507;
+  --color-footer-text:  rgba(255,255,255,0.5);
+
+  --color-nav-bg:       rgba(9,9,11,0.92);
+  --color-nav-border:   rgba(255,255,255,0.08);
+  --color-nav-link:     #94a3b8;
+  --color-nav-hover-bg: rgba(124,58,237,0.12);
+
+  --color-card-bg:      #18181b;
+  --color-card-border:  rgba(255,255,255,0.08);
+
+  --gradient-hero:      linear-gradient(135deg, #09090b 0%, #1c1535 50%, #09090b 100%);
+  --gradient-primary:   linear-gradient(135deg, #7c3aed, #a78bfa);
+  --gradient-cta-bg:    linear-gradient(135deg, #2d1857, #7c3aed);
+
+  --color-accent:       #7c3aed;
+  --color-accent-light: #a78bfa;
+  --color-accent-glow:  rgba(124,58,237,0.35);
+
+  --scrollbar-thumb:    #3f3f46;
+  --selection-bg:       rgba(124,58,237,0.2);
+
+  --btn-primary-bg:     #7c3aed;
+  --btn-primary-hover:  #6d28d9;
+  --btn-primary-text:   #ffffff;
+  --btn-primary-shadow: rgba(124,58,237,0.4);
+}
+
+/* ═══════════════════════════════════════
+   FONT / RESET
+═══════════════════════════════════════ */
+@theme {
+  --color-blue-900: var(--color-blue-900);
+  --color-blue-800: var(--color-blue-800);
+  --color-blue-700: var(--color-blue-700);
+  --color-blue-600: var(--color-blue-600);
+  --color-blue-500: var(--color-blue-500);
+  --color-blue-400: var(--color-blue-400);
+  --color-blue-200: var(--color-blue-200);
+  --color-blue-100: var(--color-blue-100);
+  --color-blue-50:  var(--color-blue-50);
+  --color-text-dark: var(--color-text-dark);
+  --color-text-body: var(--color-text-body);
+
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-body);
+  background-color: var(--color-page-bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Page background for saas dark mode sections */
+[data-theme="saas"] .bg-white {
+  background-color: var(--color-card-bg) !important;
+}
+[data-theme="saas"] .bg-white\/60,
+[data-theme="saas"] .bg-white\/70,
+[data-theme="saas"] .bg-white\/92 {
+  background-color: var(--color-nav-bg) !important;
+}
+
+/* ═══ Scrollbar ═══ */
+::selection { background: var(--selection-bg); color: var(--color-text-dark); }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-section-alt); }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-accent); }
+
+/* ═══ Utilities ═══ */
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Dark theme text overrides */
+[data-theme="saas"] .text-slate-500,
+[data-theme="saas"] .text-slate-600 { color: #64748b !important; }
+[data-theme="saas"] .text-slate-400 { color: #475569 !important; }
+[data-theme="saas"] .bg-slate-50,
+[data-theme="saas"] .bg-gray-50 { background-color: #111116 !important; }
+[data-theme="saas"] .border-slate-200,
+[data-theme="saas"] .border-slate-200\/60 { border-color: rgba(255,255,255,0.08) !important; }
+[data-theme="saas"] .shadow-\[0_4px_30px_rgba\(15\,76\,138\,0\.08\)\] {
+  box-shadow: 0 4px 30px rgba(0,0,0,0.5) !important;
+}
+
+/* Sage text overrides */
+[data-theme="sage"] .text-slate-500 { color: #4a6b57 !important; }
+
+/* ═══ Animations ═══ */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+@keyframes float-medium {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes theme-pop {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-marquee { animation: marquee 30s linear infinite; }
+.animate-marquee:hover { animation-play-state: paused; }
+.animate-float-slow { animation: float-slow 6s ease-in-out infinite; }
+.animate-float-medium { animation: float-medium 5s ease-in-out infinite; }
+.animate-pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+.animate-theme-pop { animation: theme-pop 0.2s ease-out; }
+
+/* ═══ Theme transition for all elements ═══ */
+*, *::before, *::after {
+  transition-property: background-color, border-color, color, box-shadow;
+  transition-duration: 0.35s;
+  transition-timing-function: ease;
+}
+/* But don't slow down transforms/opacity transitions */
+.hover\:-translate-y-0\.5:hover,
+.hover\:-translate-y-1:hover,
+.transition-transform,
+.animate-float-slow,
+.animate-float-medium {
+  transition-property: transform, opacity !important;
+  transition-duration: 0.3s !important;
+}
